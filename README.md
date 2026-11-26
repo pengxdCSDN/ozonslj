@@ -25,8 +25,6 @@ powershell -ExecutionPolicy Bypass -File .\scripts\dev-backend.ps1
 pnpm dev
 ```
 
-然后在 `chrome://extensions` 中加载 `extension/dist`。
-
 ## 云端部署
 
 生产/开发服务器使用 Docker Compose，应用镜像由阿里云 ACR 构建，服务器只拉取镜像，
